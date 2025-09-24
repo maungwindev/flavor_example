@@ -1,0 +1,4 @@
+flutter_icons:
+  android: true
+  ios: true # Default icon path
+  image_path: "assets/launch_icon/production.jpg"
